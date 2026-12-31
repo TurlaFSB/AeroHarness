@@ -1,0 +1,3 @@
+pl011_poll_in lines 0/18 branches 0/8 fuzz_exit 0
+pl011_poll_out NO_PROFILE fuzz_exit 1
+pl011_isr BUILD_FAILED

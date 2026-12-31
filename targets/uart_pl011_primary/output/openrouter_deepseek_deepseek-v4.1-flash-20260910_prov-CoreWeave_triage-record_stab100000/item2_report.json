@@ -1,0 +1,533 @@
+[
+  {
+    "target": "pl011_poll_in",
+    "ccn": 3,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "no_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "SUCCESS",
+    "success": true,
+    "first_attempt_success": false,
+    "total_iterations": 2,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+    "binary_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in_bin",
+    "failure_reason": null,
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "COMPILATION_ORACLE",
+        "passed": false,
+        "diagnostics": [
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+            "line": 14,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'uart_config'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 45,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+            "line": 25,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'k_spinlock'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 42,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+            "line": 29,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'pl011_regs'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 17,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+            "line": 41,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'pl011_data'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 82,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+            "line": 58,
+            "column": 36,
+            "level": "error",
+            "message": "redefinition of 'get_uart'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 29,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          }
+        ],
+        "raw_error": "clang++: warning: treating 'c' input as 'c++' when in C++ mode, this behavior is deprecated [-Wdeprecated]\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:6:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_in.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:14:8: error: redefinition of 'uart_config'\n   14 | struct uart_config {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:45:8: note: previous definition is here\n   45 | struct uart_config {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:25:8: error: redefinition of 'k_spinlock'\n   25 | struct k_spinlock {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:42:8: note: previous definition is here\n   42 | struct k_spinlock { int lock; };\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:29:8: error: redefinition of 'pl011_regs'\n   29 | struct pl011_regs {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:17:8: note: previous definition is here\n   17 | struct pl011_regs {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:41:8: error: redefinition of 'pl011_data'\n   41 | struct pl011_data {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:82:8: note: previous definition is here\n   82 | struct pl011_data {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp:58:36: error: redefinition of 'get_uart'\n   58 | static volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                    ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:29: note: previous definition is here\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                             ^\n1 warning and 5 errors generated.\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_in.c:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_in.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n1 warning generated.\n"
+      },
+      {
+        "iteration": 2,
+        "stage": "SUCCESS",
+        "passed": true,
+        "diagnostics": [],
+        "raw_error": ""
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [],
+    "first_attempt_success_strict": false,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 2
+  },
+  {
+    "target": "pl011_poll_out",
+    "ccn": 2,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "no_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "FAILED_TO_CONVERGE",
+    "success": false,
+    "first_attempt_success": false,
+    "total_iterations": 5,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+    "binary_path": null,
+    "failure_reason": "Harness compiled on the final iteration but failed the smoke-test oracle (==1789==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5a3ea8c1cc5b bp 0x7ffd814de520 sp 0x7ffd814de520 T0)).",
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "COMPILATION_ORACLE",
+        "passed": false,
+        "diagnostics": [
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 17,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'uart_config'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 45,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 25,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'k_spinlock'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 42,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 31,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'device'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 53,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 42,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'pl011_regs'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 17,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 64,
+            "column": 8,
+            "level": "error",
+            "message": "redefinition of 'pl011_data'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h",
+            "line": 82,
+            "column": 8,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 129,
+            "column": 40,
+            "level": "error",
+            "message": "redefinition of 'get_uart'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 29,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+            "line": 170,
+            "column": 17,
+            "level": "error",
+            "message": "no member named 'name' in 'device'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          }
+        ],
+        "raw_error": "clang++: warning: treating 'c' input as 'c++' when in C++ mode, this behavior is deprecated [-Wdeprecated]\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:6:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:17:8: error: redefinition of 'uart_config'\n   17 | struct uart_config {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:45:8: note: previous definition is here\n   45 | struct uart_config {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:25:8: error: redefinition of 'k_spinlock'\n   25 | struct k_spinlock {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:42:8: note: previous definition is here\n   42 | struct k_spinlock { int lock; };\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:31:8: error: redefinition of 'device'\n   31 | struct device {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:53:8: note: previous definition is here\n   53 | struct device {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:42:8: error: redefinition of 'pl011_regs'\n   42 | struct pl011_regs {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:17:8: note: previous definition is here\n   17 | struct pl011_regs {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:64:8: error: redefinition of 'pl011_data'\n   64 | struct pl011_data {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:82:8: note: previous definition is here\n   82 | struct pl011_data {\n      |        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:129:40: error: redefinition of 'get_uart'\n  129 | extern \"C\" volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:29: note: previous definition is here\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                             ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:170:17: error: no member named 'name' in 'device'\n  170 |     g_pl011_dev.name = \"pl011-fuzz\";\n      |     ~~~~~~~~~~~ ^\n1 warning and 7 errors generated.\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n1 warning generated.\n"
+      },
+      {
+        "iteration": 2,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1766==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x57b9ff752b1b bp 0x7fffc3957450 sp 0x7fffc3957450 T0)"
+      },
+      {
+        "iteration": 3,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1773==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5f4c08219c5b bp 0x7ffec14fbea0 sp 0x7ffec14fbea0 T0)"
+      },
+      {
+        "iteration": 4,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1780==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5b0648427c5b bp 0x7ffc72e02090 sp 0x7ffc72e02090 T0)"
+      },
+      {
+        "iteration": 5,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1789==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5a3ea8c1cc5b bp 0x7ffd814de520 sp 0x7ffd814de520 T0)"
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [
+      {
+        "iteration": 2,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c",
+        "site_line": 29,
+        "site_col": 9,
+        "site_function": "pl011_poll_out(device const*, unsigned char)",
+        "message": "==1766==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x57b9ff752b1b bp 0x7fffc3957450 sp 0x7fffc3957450 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter2/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc",
+        "evidence_excerpt": "==1766==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x57b9ff752b1b bp 0x7fffc3957450 sp 0x7fffc3957450 T0)\n==1766==The signal is caused by a READ memory access.\n==1766==Hint: address points to the zero page.\n    #0 0x57b9ff752b1b in pl011_poll_out(device const*, unsigned char) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9\n    #1 0x57b9ff7529b2 in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:102:9\n    #2 0x57b9ff65dc54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4cc54) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #3 0x57b9ff65d349 in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long, bool, fuzzer::InputInfo*, bool, bool*) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4c349) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #4 0x57b9ff65efd6 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4dfd6) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #5 0x57b9ff65f477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4e477) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #6 0x57b9ff64c96f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x3b96f) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #7 0x57b9ff676ff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x65ff6) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n    #8 0x7dde5482a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x7dde5482a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #10 0x57b9ff641954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x30954) (BuildId: c0bddb00b8d24208bffd4e1deef27afd71701bbe)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9 in pl011_poll_out(device const*, unsigned char)\n==1766==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n0xa,\n\\012\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter2/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter2/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc\nBase64: Cg==",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      },
+      {
+        "iteration": 3,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c",
+        "site_line": 29,
+        "site_col": 9,
+        "site_function": "pl011_poll_out(device const*, unsigned char)",
+        "message": "==1773==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5f4c08219c5b bp 0x7ffec14fbea0 sp 0x7ffec14fbea0 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter3/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc",
+        "evidence_excerpt": "==1773==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5f4c08219c5b bp 0x7ffec14fbea0 sp 0x7ffec14fbea0 T0)\n==1773==The signal is caused by a READ memory access.\n==1773==Hint: address points to the zero page.\n    #0 0x5f4c08219c5b in pl011_poll_out(device const*, unsigned char) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9\n    #1 0x5f4c08219b2e in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:116:9\n    #2 0x5f4c08124c54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4cc54) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #3 0x5f4c08124349 in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long, bool, fuzzer::InputInfo*, bool, bool*) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4c349) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #4 0x5f4c08125fd6 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4dfd6) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #5 0x5f4c08126477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4e477) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #6 0x5f4c0811396f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x3b96f) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #7 0x5f4c0813dff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x65ff6) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n    #8 0x756fac42a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x756fac42a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #10 0x5f4c08108954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x30954) (BuildId: 1cfa9275b054273af91008160fed76eab213e4a2)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9 in pl011_poll_out(device const*, unsigned char)\n==1773==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n0xa,\n\\012\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter3/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter3/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc\nBase64: Cg==",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      },
+      {
+        "iteration": 4,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c",
+        "site_line": 29,
+        "site_col": 9,
+        "site_function": "pl011_poll_out(device const*, unsigned char)",
+        "message": "==1780==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5b0648427c5b bp 0x7ffc72e02090 sp 0x7ffc72e02090 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter4/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc",
+        "evidence_excerpt": "==1780==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5b0648427c5b bp 0x7ffc72e02090 sp 0x7ffc72e02090 T0)\n==1780==The signal is caused by a READ memory access.\n==1780==Hint: address points to the zero page.\n    #0 0x5b0648427c5b in pl011_poll_out(device const*, unsigned char) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9\n    #1 0x5b0648427b2e in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:100:9\n    #2 0x5b0648332c54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4cc54) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #3 0x5b0648332349 in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long, bool, fuzzer::InputInfo*, bool, bool*) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4c349) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #4 0x5b0648333fd6 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4dfd6) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #5 0x5b0648334477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4e477) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #6 0x5b064832196f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x3b96f) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #7 0x5b064834bff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x65ff6) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #8 0x74b2b4e2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x74b2b4e2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #10 0x5b0648316954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x30954) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9 in pl011_poll_out(device const*, unsigned char)\n==1780==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n0xa,\n\\012\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter4/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter4/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc\nBase64: Cg==",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      },
+      {
+        "iteration": 5,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c",
+        "site_line": 29,
+        "site_col": 9,
+        "site_function": "pl011_poll_out(device const*, unsigned char)",
+        "message": "==1789==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5a3ea8c1cc5b bp 0x7ffd814de520 sp 0x7ffd814de520 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter5/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc",
+        "evidence_excerpt": "==1789==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x5a3ea8c1cc5b bp 0x7ffd814de520 sp 0x7ffd814de520 T0)\n==1789==The signal is caused by a READ memory access.\n==1789==Hint: address points to the zero page.\n    #0 0x5a3ea8c1cc5b in pl011_poll_out(device const*, unsigned char) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9\n    #1 0x5a3ea8c1cb2e in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp:100:9\n    #2 0x5a3ea8b27c54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4cc54) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #3 0x5a3ea8b27349 in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long, bool, fuzzer::InputInfo*, bool, bool*) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4c349) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #4 0x5a3ea8b28fd6 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4dfd6) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #5 0x5a3ea8b29477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x4e477) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #6 0x5a3ea8b1696f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x3b96f) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #7 0x5a3ea8b40ff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x65ff6) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n    #8 0x7913fba2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x7913fba2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #10 0x5a3ea8b0b954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin+0x30954) (BuildId: 4cf17a9446793050589a42b63aedcd1c230ccfe3)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_poll_out.c:29:9 in pl011_poll_out(device const*, unsigned char)\n==1789==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n0xa,\n\\012\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter5/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_poll_out/crashes/iter5/crash-adc83b19e793491b1c6ea0fd8b46cd9f32e592fc\nBase64: Cg==",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      }
+    ],
+    "first_attempt_success_strict": false,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 5
+  },
+  {
+    "target": "pl011_isr",
+    "ccn": 4,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "no_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "FAILED_TO_CONVERGE",
+    "success": false,
+    "first_attempt_success": false,
+    "total_iterations": 5,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+    "binary_path": null,
+    "failure_reason": "Exceeded maximum repair iterations without producing a harness that compiles and links cleanly.",
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "COMPILATION_ORACLE",
+        "passed": false,
+        "diagnostics": [
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+            "line": 42,
+            "column": 40,
+            "level": "error",
+            "message": "redefinition of 'get_uart'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 29,
+            "level": "note",
+            "message": "previous definition is here"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          }
+        ],
+        "raw_error": "clang++: warning: treating 'c' input as 'c++' when in C++ mode, this behavior is deprecated [-Wdeprecated]\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:6:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:42:40: error: redefinition of 'get_uart'\n   42 | extern \"C\" volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                        ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:29: note: previous definition is here\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                             ^\n1 warning and 1 error generated.\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n1 warning generated.\n"
+      },
+      {
+        "iteration": 2,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1801==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x58c9ae268032 bp 0x7ffd74e27210 sp 0x7ffd74e271c0 T0)"
+      },
+      {
+        "iteration": 3,
+        "stage": "COMPILATION_ORACLE",
+        "passed": false,
+        "diagnostics": [
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+            "line": 170,
+            "column": 9,
+            "level": "error",
+            "message": "no member named 'name' in 'device'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          }
+        ],
+        "raw_error": "clang++: warning: treating 'c' input as 'c++' when in C++ mode, this behavior is deprecated [-Wdeprecated]\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:5:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:170:9: error: no member named 'name' in 'device'\n  170 |     dev.name = dev_name;\n      |     ~~~ ^\n1 warning and 1 error generated.\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n1 warning generated.\n"
+      },
+      {
+        "iteration": 4,
+        "stage": "SMOKE_TEST_ORACLE",
+        "passed": false,
+        "diagnostics": [],
+        "raw_error": "==1813==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x5d12d4cb9052 bp 0x7ffec34abcf0 sp 0x7ffec34abca0 T0)"
+      },
+      {
+        "iteration": 5,
+        "stage": "COMPILATION_ORACLE",
+        "passed": false,
+        "diagnostics": [
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+            "line": 136,
+            "column": 32,
+            "level": "error",
+            "message": "variable has incomplete type 'struct pl011_config'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+            "line": 136,
+            "column": 19,
+            "level": "note",
+            "message": "forward declaration of 'pl011_config'"
+          },
+          {
+            "file": "/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h",
+            "line": 40,
+            "column": 59,
+            "level": "warning",
+            "message": "unused parameter 'dev' [-Wunused-parameter]"
+          }
+        ],
+        "raw_error": "clang++: warning: treating 'c' input as 'c++' when in C++ mode, this behavior is deprecated [-Wdeprecated]\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:5:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:136:32: error: variable has incomplete type 'struct pl011_config'\n  136 |     static struct pl011_config cfg;\n      |                                ^\n/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:136:19: note: forward declaration of 'pl011_config'\n  136 |     static struct pl011_config cfg;\n      |                   ^\n1 warning and 1 error generated.\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.h:12:\nIn file included from /mnt/d/aeroharness/targets/uart_pl011_primary/common_stubs.h:76:\n/mnt/d/aeroharness/targets/uart_pl011_primary/../../zephyr-src/drivers/serial/uart_pl011_registers.h:40:59: warning: unused parameter 'dev' [-Wunused-parameter]\n   40 | volatile struct pl011_regs *get_uart(const struct device *dev)\n      |                                                           ^\n1 warning generated.\n"
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [
+      {
+        "iteration": 2,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c",
+        "site_line": 29,
+        "site_col": 12,
+        "site_function": "pl011_isr(device const*)",
+        "message": "==1801==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x58c9ae268032 bp 0x7ffd74e27210 sp 0x7ffd74e271c0 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter2/crash-da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "evidence_excerpt": "==1801==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x58c9ae268032 bp 0x7ffd74e27210 sp 0x7ffd74e271c0 T0)\n==1801==The signal is caused by a READ memory access.\n==1801==Hint: address points to the zero page.\n    #0 0x58c9ae268032 in pl011_isr(device const*) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:29:12\n    #1 0x58c9ae267dad in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:137:5\n    #2 0x58c9ae171c54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4dc54) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n    #3 0x58c9ae172e81 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4ee81) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n    #4 0x58c9ae173477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4f477) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n    #5 0x58c9ae16096f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x3c96f) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n    #6 0x58c9ae18aff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x66ff6) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n    #7 0x78a45f42a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #8 0x78a45f42a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x58c9ae155954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x31954) (BuildId: 358e726f5f74b8d78eee03c1cff2721a2bd16ad6)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:29:12 in pl011_isr(device const*)\n==1801==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n\n\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter2/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter2/crash-da39a3ee5e6b4b0d3255bfef95601890afd80709\nBase64: ",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      },
+      {
+        "iteration": 4,
+        "stage": "SMOKE_TEST_ORACLE",
+        "verdict": "TARGET_SIDE",
+        "site_file": "/mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c",
+        "site_line": 29,
+        "site_col": 12,
+        "site_function": "pl011_isr(device const*)",
+        "message": "==1813==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x5d12d4cb9052 bp 0x7ffec34abcf0 sp 0x7ffec34abca0 T0)",
+        "reproducer_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter4/crash-da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "evidence_excerpt": "==1813==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000040 (pc 0x5d12d4cb9052 bp 0x7ffec34abcf0 sp 0x7ffec34abca0 T0)\n==1813==The signal is caused by a READ memory access.\n==1813==Hint: address points to the zero page.\n    #0 0x5d12d4cb9052 in pl011_isr(device const*) /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:29:12\n    #1 0x5d12d4cb8dcd in LLVMFuzzerTestOneInput /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp:143:5\n    #2 0x5d12d4bc2c54 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4dc54) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n    #3 0x5d12d4bc3e81 in fuzzer::Fuzzer::ReadAndExecuteSeedCorpora(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4ee81) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n    #4 0x5d12d4bc4477 in fuzzer::Fuzzer::Loop(std::vector<fuzzer::SizedFile, std::allocator<fuzzer::SizedFile>>&) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x4f477) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n    #5 0x5d12d4bb196f in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x3c96f) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n    #6 0x5d12d4bdbff6 in main (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x66ff6) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n    #7 0x707a8fa2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #8 0x707a8fa2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: f4b9688e06e5cbd9a4d6ce8cb3c53d639fc8db42)\n    #9 0x5d12d4ba6954 in _start (/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin+0x31954) (BuildId: ff42b7054d225c8b48c6ba65f86d3d5ca2a58094)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /mnt/d/aeroharness/targets/uart_pl011_primary/pl011_isr.c:29:12 in pl011_isr(device const*)\n==1813==ABORTING\nMS: 0 ; base unit: 0000000000000000000000000000000000000000\n\n\nartifact_prefix='/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter4/'; Test unit written to /mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_triage-record_stab100000/pl011_isr/crashes/iter4/crash-da39a3ee5e6b4b0d3255bfef95601890afd80709\nBase64: ",
+        "status": "CANDIDATE: requires reachability triage through the target's public API",
+        "masked_by_repair": false
+      }
+    ],
+    "first_attempt_success_strict": false,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 5
+  }
+]

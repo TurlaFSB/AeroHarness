@@ -1,0 +1,3 @@
+pl011_poll_in lines 15/18 branches 3/8 fuzz_exit 0
+pl011_poll_out lines 5/7 branches 1/2 fuzz_exit 0
+pl011_isr lines 7/16 branches 3/8 fuzz_exit 0

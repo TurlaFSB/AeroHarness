@@ -1,0 +1,113 @@
+[
+  {
+    "target": "pl011_poll_in",
+    "ccn": 3,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "convention_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "SUCCESS",
+    "success": true,
+    "first_attempt_success": true,
+    "total_iterations": 1,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in.cpp",
+    "binary_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_poll_in/fuzz_pl011_poll_in_bin",
+    "failure_reason": null,
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "SUCCESS",
+        "passed": true,
+        "diagnostics": [],
+        "raw_error": ""
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [],
+    "first_attempt_success_strict": true,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 1
+  },
+  {
+    "target": "pl011_poll_out",
+    "ccn": 2,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "convention_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "SUCCESS",
+    "success": true,
+    "first_attempt_success": true,
+    "total_iterations": 1,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out.cpp",
+    "binary_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_poll_out/fuzz_pl011_poll_out_bin",
+    "failure_reason": null,
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "SUCCESS",
+        "passed": true,
+        "diagnostics": [],
+        "raw_error": ""
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [],
+    "first_attempt_success_strict": true,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 1
+  },
+  {
+    "target": "pl011_isr",
+    "ccn": 4,
+    "offline_smoke_test": false,
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-20260910",
+    "provider_pinned": "CoreWeave",
+    "reasoning": "off",
+    "max_tokens": 4096,
+    "prompt_variant": "convention_note",
+    "crash_triage": "record",
+    "stability_runs": 100000,
+    "wrap_probe_runs": 0,
+    "coverage_feedback_min": 0.0,
+    "escalate_after": 0,
+    "status": "SUCCESS",
+    "success": true,
+    "first_attempt_success": true,
+    "total_iterations": 1,
+    "harness_file_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_isr/fuzz_pl011_isr.cpp",
+    "binary_path": "/mnt/d/aeroharness/targets/uart_pl011_primary/output/openrouter_deepseek_deepseek-v4.1-flash-20260910_prov-CoreWeave_convnote_triage-record_stab100000/pl011_isr/fuzz_pl011_isr_bin",
+    "failure_reason": null,
+    "history": [
+      {
+        "iteration": 1,
+        "stage": "SUCCESS",
+        "passed": true,
+        "diagnostics": [],
+        "raw_error": ""
+      }
+    ],
+    "coverage_feedback": null,
+    "candidate_findings": [],
+    "first_attempt_success_strict": true,
+    "rule_fix_iterations": [],
+    "llm_calls_this_target": 1
+  }
+]
